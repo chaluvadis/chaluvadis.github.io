@@ -128,7 +128,7 @@
   <text x="100" y="240" class="accent" font-family="Mono, monospace" font-size="18" font-weight="700">&gt; nomad_in_code</text>
   <text x="100" y="300" class="bright" font-family="Mono, monospace" font-size="48" font-weight="800">SURENDRA</text>
   <text x="100" y="360" class="bright" font-family="Mono, monospace" font-size="48" font-weight="800">CHALUVADI</text>
-  <text x="100" y="410" class="dim" font-family="Mono, monospace" font-size="16">platform &amp; backend engineer</text>
+  <text x="100" y="410" class="dim" font-family="Mono, monospace" font-size="16">genai · rag · ai agents</text>
 
   <!-- Right side: Terminal snippet -->
   <rect x="750" y="180" width="350" height="250" rx="12" fill="#0f0c09" stroke="#d4944a" stroke-opacity="0.15" stroke-width="1"/>
@@ -144,7 +144,7 @@
   <!-- Terminal content -->
   <text x="770" y="240" class="accent" font-family="Mono, monospace" font-size="13">&gt;</text>
   <text x="795" y="240" class="dim" font-family="Mono, monospace" font-size="13">whoami</text>
-  <text x="795" y="268" class="text" font-family="Mono, monospace" font-size="13">surendra chaluvadi — platform engineer</text>
+  <text x="795" y="268" class="text" font-family="Mono, monospace" font-size="13">surendra chaluvadi — genai / rag / agents</text>
 
   <text x="770" y="300" class="accent" font-family="Mono, monospace" font-size="13">&gt;</text>
   <text x="795" y="300" class="dim" font-family="Mono, monospace" font-size="13">cat motto.txt</text>
@@ -152,7 +152,7 @@
 
   <text x="770" y="360" class="accent" font-family="Mono, monospace" font-size="13">&gt;</text>
   <text x="795" y="360" class="dim" font-family="Mono, monospace" font-size="13">echo $FOCUS</text>
-  <text x="795" y="388" class="text" font-family="Mono, monospace" font-size="13">kubernetes · tooling · zero-trust</text>
+  <text x="795" y="388" class="text" font-family="Mono, monospace" font-size="13">genai · rag · ai agents</text>
 
   <text x="795" y="420" class="accent" font-family="Mono, monospace" font-size="13">&gt;</text>
   <text x="820" y="420" class="text" font-family="Mono, monospace" font-size="13" opacity="0.5">_</text>
